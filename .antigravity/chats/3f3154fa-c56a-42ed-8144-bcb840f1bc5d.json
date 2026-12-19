@@ -28,6 +28,54 @@
       "created_at": "2026-12-19T13:07:06.894Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "fadbdea5-278b-481a-a8b6-4b371b54aed0",
+      "role": "user",
+      "content": "سلام",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-19T13:07:14.768Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "31be323d-d76d-4d81-91c5-9710eb17516f",
+      "role": "agent",
+      "content": "سلام! چطور می‌تونم کمکتون کنم؟",
+      "status": "completed",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "fadbdea5-278b-481a-a8b6-4b371b54aed0",
+      "created_at": "2026-12-19T13:07:20.550Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "9784344e-4728-4a39-8f70-7b7ce5f50d7c",
+      "role": "user",
+      "content": "تو الان رو کامپیوترمی؟",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-19T13:07:22.589Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "d1099abe-ae25-40a2-a4c1-2a148c6f64a6",
+      "role": "agent",
+      "content": "نه، من الان روی کامپیوتر شخصی خودت نیستم. من در یک فضای کاری جداگانه (لینوکس) روی سرور اجرا می‌شم که فقط برای همین پروژه‌ت هست و به فایل‌ها یا سیستم کامپیوتر تو دسترسی ندارم.\n\nاینجا می‌تونم کدهای پروژه رو بسازم و ویرایش کنم، دستورها رو اجرا کنم و نتیجه رو برای پیش‌نمایش آماده کنم. چه کاری می‌خوای انجام بدیم؟",
+      "status": "completed",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "9784344e-4728-4a39-8f70-7b7ce5f50d7c",
+      "created_at": "2026-12-19T13:07:28.569Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
